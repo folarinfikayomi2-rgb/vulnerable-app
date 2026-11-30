@@ -28,3 +28,5 @@ jobs:
 
       - name: Scan Python code
         run: bandit -r . -ll
+      - name: Install dependencies
+        run: pip install -r requirements.txt
